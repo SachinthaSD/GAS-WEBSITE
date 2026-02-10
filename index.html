@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DDS Gas Center | Premium Laugfs Gas Dealer</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        laugfs: {
+                            yellow: '#FFD700',
+                            dark: '#eda800',
+                            blue: '#0056b3',
+                            navy: '#0a192f',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .hero-pattern {
+            background-image: linear-gradient(to right bottom, rgba(10, 25, 47, 0.8), rgba(0, 86, 179, 0.8)), url('https://images.unsplash.com/photo-1626074961816-b2235c5c82dc?q=80&w=1920&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 font-sans antialiased">
+
+    <!-- Navigation -->
+    <nav class="glass-nav fixed w-full z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="index.html" class="flex-shrink-0 flex items-center gap-2">
+                    <div
+                        class="w-12 h-12 rounded-full flex items-center justify-center overflow-hidden border-2 border-laugfs-yellow">
+                        <img class="w-full h-full object-cover" src="./assets/images/logo.png" alt="DDS Gas Logo">
+                    </div>
+                    <span class="font-bold text-xl md:text-2xl tracking-tighter text-laugfs-navy">DDS <span
+                            class="text-laugfs-blue">GAS </span><span class="text-laugfs-blue">CENTER</span></span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html"
+                        class="text-laugfs-blue font-semibold hover:text-laugfs-dark transition">Home</a>
+                    <a href="products.html" class="text-gray-600 hover:text-laugfs-blue transition">Products</a>
+                    <a href="about.html" class="text-gray-600 hover:text-laugfs-blue transition">About Us</a>
+                    <a href="contact.html"
+                        class="px-5 py-2.5 bg-laugfs-blue text-white rounded-full font-medium hover:bg-blue-700 transition shadow-lg shadow-blue-500/30">Contact
+                        Us</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-laugfs-blue focus:outline-none p-2">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu (Hidden) -->
+        <div id="mobile-menu"
+            class="hidden md:hidden bg-white border-t border-gray-100 shadow-xl absolute w-full left-0">
+            <div class="px-4 pt-2 pb-4 space-y-1">
+                <a href="index.html" class="block px-3 py-3 text-laugfs-blue font-bold bg-blue-50 rounded-lg">Home</a>
+                <a href="products.html"
+                    class="block px-3 py-3 text-gray-700 hover:bg-gray-50 hover:text-laugfs-blue rounded-lg font-medium">Products</a>
+                <a href="about.html"
+                    class="block px-3 py-3 text-gray-700 hover:bg-gray-50 hover:text-laugfs-blue rounded-lg font-medium">About
+                    Us</a>
+                <a href="contact.html"
+                    class="block px-3 py-3 text-gray-700 hover:bg-gray-50 hover:text-laugfs-blue rounded-lg font-medium">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-[90vh] md:h-screen flex items-center justify-center hero-pattern text-white">
+        <div class="absolute inset-0 bg-black/40"></div>
+        <div
+            class="relative z-10 text-center px-4 max-w-5xl mx-auto hero-content opacity-0 translate-y-10 transition-all duration-1000 ease-out mt-16 md:mt-0">
+            <span
+                class="inline-block py-1 px-3 rounded-full bg-laugfs-yellow/20 border border-laugfs-yellow text-laugfs-yellow text-xs md:text-sm font-semibold mb-6 tracking-wider uppercase backdrop-blur-sm">
+                Authorized Laugfs Dealer
+            </span>
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
+                Fueling Your Life with <br>
+                <span class="text-laugfs-yellow">Reliable Energy</span>
+            </h1>
+            <p class="text-base md:text-xl text-gray-200 mb-10 max-w-2xl mx-auto font-light leading-relaxed">
+                DDS Gas Center provides the fastest Laugfs Gas delivery in town. Safe, reliable, and always ready to
+                serve you.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center px-6">
+                <a href="products.html"
+                    class="w-full sm:w-auto px-8 py-4 bg-laugfs-yellow text-laugfs-navy font-bold rounded-lg hover:bg-laugfs-dark transition transform hover:scale-105 shadow-xl shadow-yellow-500/20 text-center">
+                    Order Now <i class="fa-solid fa-arrow-right ml-2"></i>
+                </a>
+                <a href="contact.html"
+                    class="w-full sm:w-auto px-8 py-4 bg-white/10 backdrop-blur-md border-2 border-white text-white font-semibold rounded-lg hover:bg-white hover:text-laugfs-navy transition text-center">
+                    Contact Us
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll Down Indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce hidden md:block">
+            <a href="#features" class="text-white/70 hover:text-white transition">
+                <i class="fa-solid fa-chevron-down text-3xl"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 md:mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-laugfs-navy mb-4">Why Choose DDS Gas Center?</h2>
+                <div class="w-24 h-1 bg-laugfs-yellow mx-auto rounded"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-10">
+                <!-- Feature 1 -->
+                <div
+                    class="service-card bg-gray-50 p-8 rounded-2xl shadow-sm hover:shadow-xl transition duration-300 border border-gray-100 group">
+                    <div
+                        class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center text-laugfs-blue text-3xl mb-6 group-hover:bg-laugfs-blue group-hover:text-white transition duration-300">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Fast Delivery</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        We deliver your cylinder within 30 minutes in the local area. No waiting, no hassle.
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div
+                    class="service-card bg-gray-50 p-8 rounded-2xl shadow-sm hover:shadow-xl transition duration-300 border border-gray-100 group">
+                    <div
+                        class="w-16 h-16 bg-yellow-100 rounded-2xl flex items-center justify-center text-laugfs-dark text-3xl mb-6 group-hover:bg-laugfs-yellow group-hover:text-laugfs-navy transition duration-300">
+                        <i class="fa-solid fa-certificate"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Genuine Products</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        100% Authorized Laugfs Gas dealer. Safety sealed and weight checked for your peace of mind.
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div
+                    class="service-card bg-gray-50 p-8 rounded-2xl shadow-sm hover:shadow-xl transition duration-300 border border-gray-100 group">
+                    <div
+                        class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center text-green-600 text-3xl mb-6 group-hover:bg-green-500 group-hover:text-white transition duration-300">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Excellent Support</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Need help connecting? Leakage concern? Our expert team is just a phone call away.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Showcase Preview -->
+    <section class="py-16 md:py-24 bg-gray-900 text-white relative overflow-hidden">
+        <!-- Background Elements -->
+        <div
+            class="absolute top-0 right-0 w-96 h-96 bg-laugfs-blue/20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3">
+        </div>
+        <div
+            class="absolute bottom-0 left-0 w-96 h-96 bg-laugfs-yellow/10 rounded-full blur-3xl translate-y-1/3 -translate-x-1/3">
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-12">
+                <div class="md:w-1/2 text-center md:text-left">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-6">Premium Laugfs Gas Cylinders</h2>
+                    <p class="text-gray-400 text-lg mb-8">
+                        The trusted yellow cylinder for your home and business. Available in 2kg, 5kg, and 12.5kg sizes.
+                    </p>
+                    <ul class="space-y-4 mb-8 text-left inline-block">
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-check text-laugfs-yellow shrink-0"></i>
+                            <span>Safety Sealed</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-check text-laugfs-yellow shrink-0"></i>
+                            <span>Correct Weight Guaranteed</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-check text-laugfs-yellow shrink-0"></i>
+                            <span>Compatible Accessories Available</span>
+                        </li>
+                    </ul>
+                    <div class="block">
+                        <a href="products.html"
+                            class="inline-block px-8 py-3 bg-white text-gray-900 font-bold rounded-lg hover:bg-gray-100 transition shadow-lg w-full md:w-auto text-center">
+                            View All Products
+                        </a>
+                    </div>
+                </div>
+                <!-- Image Placeholder -->
+                <div class="md:w-1/2 relative w-full">
+                    <div
+                        class="relative rounded-2xl overflow-hidden shadow-2xl shadow-blue-500/20 border border-gray-700 transform hover:scale-105 transition duration-500">
+                        <img src="./assets/images/about.jpg" alt="Gas Cylinders"
+                            class="w-full h-64 md:h-auto object-cover">
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-6">
+                            <span class="text-laugfs-yellow font-bold text-xl">Laugfs Gas</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 md:py-20 bg-laugfs-yellow overflow-hidden relative">
+        <div class="absolute inset-0 opacity-10 pattern-dots"></div>
+        <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
+            <h2 class="text-3xl md:text-5xl font-bold text-laugfs-navy mb-6">Need Gas Urgently?</h2>
+            <p class="text-laugfs-navy/80 text-lg md:text-xl mb-10 font-medium">Don't let your cooking stop. Call DDS
+                Gas Center now!</p>
+            <a href="tel:+94775370776"
+                class="inline-flex items-center justify-center gap-3 px-8 py-4 md:px-10 md:py-5 bg-laugfs-navy text-white text-lg font-bold rounded-full shadow-xl hover:bg-gray-900 transition hover:-translate-y-1 w-full md:w-auto">
+                <i class="fa-solid fa-phone-volume animate-pulse"></i> Call Now
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="col-span-1 md:col-span-2">
+                <div class="flex items-center gap-2 mb-4">
+                    <div
+                        class="w-10 h-10 rounded-full flex items-center justify-center overflow-hidden border border-laugfs-yellow">
+                        <img class="w-full h-full object-cover" src="./assets/images/logo.png" alt="Logo">
+                    </div>
+                    <span class="font-bold text-xl text-white">DDS <span class="text-laugfs-yellow">GAS </span><span
+                            class="text-laugfs-yellow">CENTER</span></span>
+                </div>
+                <p class="text-sm text-gray-400 max-w-xs leading-relaxed">
+                    Your trusted partner for Laugfs Gas distribution. Reliable service, genuine products, and customer
+                    satisfaction is our priority.
+                </p>
+            </div>
+            <div>
+                <h4
+                    class="text-white font-bold mb-4 uppercase text-sm tracking-wider border-b border-gray-700 pb-2 inline-block md:block md:border-none">
+                    Quick Links</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="index.html" class="hover:text-laugfs-yellow transition">Home</a></li>
+                    <li><a href="products.html" class="hover:text-laugfs-yellow transition">Products</a></li>
+                    <li><a href="about.html" class="hover:text-laugfs-yellow transition">About Us</a></li>
+                    <li><a href="contact.html" class="hover:text-laugfs-yellow transition">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4
+                    class="text-white font-bold mb-4 uppercase text-sm tracking-wider border-b border-gray-700 pb-2 inline-block md:block md:border-none">
+                    Contact</h4>
+                <ul class="space-y-3 text-sm">
+                    <li class="flex items-start gap-2">
+                        <i class="fa-solid fa-location-dot text-laugfs-yellow mt-1"></i>
+                        <span>No.266/1 Moratuwa Road, Suwarapola, Piliyandala</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i class="fa-solid fa-phone text-laugfs-yellow"></i>
+                        <a href="tel:+94775370776" class="hover:text-white transition">+94 775 370 776</a>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i class="fa-solid fa-envelope text-laugfs-yellow"></i>
+                        <a href="mailto:ddsgas@gmail.com" class="hover:text-white transition">ddsgas@gmail.com</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 mt-12 pt-8 border-t border-gray-800 text-center text-sm text-gray-500">
+            &copy; 2024 DDS Gas Center. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Simple Script for Mobile Menu & Animations -->
+    <script>
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        if (btn && menu) {
+            btn.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+            });
+        }
+
+        // Hero Animation
+        window.addEventListener('load', () => {
+            const heroContent = document.querySelector('.hero-content');
+            if (heroContent) {
+                heroContent.classList.remove('opacity-0', 'translate-y-10');
+            }
+        });
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (nav) {
+                if (window.scrollY > 50) {
+                    nav.classList.add('shadow-md');
+                } else {
+                    nav.classList.remove('shadow-md');
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>

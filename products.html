@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | DDS Gas Center</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        laugfs: {
+                            yellow: '#FFD700',
+                            dark: '#eda800',
+                            blue: '#0056b3',
+                            navy: '#0a192f',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-gray-50 text-gray-800 font-sans antialiased flex flex-col min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="bg-laugfs-navy text-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex-shrink-0 flex items-center gap-2">
+                    <div
+                        class="w-10 h-10 rounded-full flex items-center justify-center overflow-hidden border border-laugfs-yellow bg-white">
+                        <img class="w-full h-full object-cover" src="./assets/images/logo.png" alt="DDS Gas Logo">
+                    </div>
+                    <span class="font-bold text-xl md:text-2xl tracking-tighter">DDS <span class="text-laugfs-yellow">
+                            GAS </span><span class="text-laugfs-yellow">CENTER</span></span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="hover:text-laugfs-yellow transition">Home</a>
+                    <a href="products.html"
+                        class="text-laugfs-yellow font-bold border-b-2 border-laugfs-yellow">Products</a>
+                    <a href="about.html" class="hover:text-laugfs-yellow transition">About Us</a>
+                    <a href="contact.html"
+                        class="px-5 py-2 bg-laugfs-yellow text-laugfs-navy rounded-full font-bold hover:bg-yellow-400 transition">Contact
+                        Us</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-white hover:text-laugfs-yellow focus:outline-none p-2">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu (Hidden) -->
+        <div id="mobile-menu"
+            class="hidden md:hidden bg-laugfs-navy border-t border-gray-700 shadow-xl absolute w-full left-0">
+            <div class="px-4 pt-2 pb-4 space-y-1">
+                <a href="index.html"
+                    class="block px-3 py-3 text-gray-300 hover:bg-laugfs-blue hover:text-white rounded-lg font-medium">Home</a>
+                <a href="products.html"
+                    class="block px-3 py-3 text-laugfs-yellow font-bold bg-laugfs-blue/20 rounded-lg">Products</a>
+                <a href="about.html"
+                    class="block px-3 py-3 text-gray-300 hover:bg-laugfs-blue hover:text-white rounded-lg font-medium">About
+                    Us</a>
+                <a href="contact.html"
+                    class="block px-3 py-3 text-gray-300 hover:bg-laugfs-blue hover:text-white rounded-lg font-medium">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="bg-gray-100 py-12 border-b">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h1 class="text-3xl md:text-4xl font-bold text-laugfs-navy mb-4">Our Products</h1>
+            <p class="text-gray-600 max-w-2xl mx-auto px-4">Genuine Laugfs Gas cylinders and accessories delivered to
+                your doorstep.</p>
+        </div>
+    </div>
+
+    <!-- Products Grid -->
+    <section class="py-16 bg-white flex-grow">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Category: Gas Cylinders -->
+            <div class="mb-16">
+                <h2 class="text-2xl font-bold text-gray-800 mb-8 border-l-4 border-laugfs-yellow pl-4">Laugfs Gas
+                    Cylinders</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                    <!-- Product 1: 12.5kg -->
+                    <div
+                        class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition overflow-hidden border border-gray-100 flex flex-col group">
+                        <div class="h-64 bg-gray-50 flex items-center justify-center p-8 relative">
+                            <span
+                                class="absolute top-4 right-4 bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-md z-10">Best
+                                Seller</span>
+                            <!-- Cylinder Image Container -->
+                            <div
+                                class="w-40 h-auto flex items-center justify-center transform group-hover:scale-105 transition duration-300">
+                                <img class="max-w-full max-h-56 drop-shadow-xl" src="./assets/images/12kggas.png"
+                                    alt="12.5kg Gas Cylinder">
+                            </div>
+                        </div>
+                        <div class="p-6 flex-grow flex flex-col text-center">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">12.5kg Domestic Cylinder</h3>
+                            <p class="text-gray-500 text-sm mb-4">The standard size for household cooking. Long-lasting
+                                and reliable.</p>
+                            <div class="mt-auto">
+                                <span class="block text-2xl font-bold text-laugfs-blue mb-4">Rs. 4330.00</span>
+                                <a href="contact.html"
+                                    class="block w-full py-3 bg-laugfs-navy text-white font-bold rounded-lg hover:bg-blue-900 transition shadow-md hover:shadow-lg">
+                                    Order Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2: 5kg -->
+                    <div
+                        class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition overflow-hidden border border-gray-100 flex flex-col group">
+                        <div class="h-64 bg-gray-50 flex items-center justify-center p-8">
+                            <div
+                                class="w-40 h-auto flex items-center justify-center transform group-hover:scale-105 transition duration-300">
+                                <img class="max-w-full max-h-48 drop-shadow-xl" src="./assets/images/5kggas.png"
+                                    alt="5kg Gas Cylinder">
+                            </div>
+                        </div>
+                        <div class="p-6 flex-grow flex flex-col text-center">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">5kg Compact Cylinder</h3>
+                            <p class="text-gray-500 text-sm mb-4">Perfect for small families or as a backup cylinder.
+                            </p>
+                            <div class="mt-auto">
+                                <span class="block text-2xl font-bold text-laugfs-blue mb-4">Rs. 1,742.00</span>
+                                <a href="contact.html"
+                                    class="block w-full py-3 bg-laugfs-navy text-white font-bold rounded-lg hover:bg-blue-900 transition shadow-md hover:shadow-lg">
+                                    Order Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3: 2kg -->
+                    <div
+                        class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition overflow-hidden border border-gray-100 flex flex-col group">
+                        <div class="h-64 bg-gray-50 flex items-center justify-center p-8">
+                            <div
+                                class="w-40 h-auto flex items-center justify-center transform group-hover:scale-105 transition duration-300">
+                                <img class="max-w-full max-h-40 drop-shadow-xl" src="./assets/images/2kggass.png"
+                                    alt="2kg Camping Cylinder">
+                            </div>
+                        </div>
+                        <div class="p-6 flex-grow flex flex-col text-center">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">2kg Camping Cylinder</h3>
+                            <p class="text-gray-500 text-sm mb-4">Portable and lightweight. Ideal for camping and
+                                outdoor activities.</p>
+                            <div class="mt-auto">
+                                <span class="block text-2xl font-bold text-laugfs-blue mb-4">Rs. 697.00</span>
+                                <a href="contact.html"
+                                    class="block w-full py-3 bg-laugfs-navy text-white font-bold rounded-lg hover:bg-blue-900 transition shadow-md hover:shadow-lg">
+                                    Order Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Category: Accessories -->
+            <div>
+                <h2 class="text-2xl font-bold text-gray-800 mb-8 border-l-4 border-laugfs-blue pl-4">Accessories</h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+                    <!-- Accessory 1 -->
+                    <div
+                        class="bg-white p-4 rounded-lg shadow border hover:border-laugfs-yellow transition cursor-pointer group hover:shadow-lg">
+                        <div
+                            class="h-32 md:h-40 bg-yellow-100 rounded mb-4 flex items-center justify-center group-hover:bg-yellow-50 transition">
+                            <!-- <i class="fa-solid fa-gauge-high text-4xl text-gray-400 group-hover:text-laugfs-dark transition"></i> -->
+                            <img class="max-w-full max-h-40 drop-shadow-xl" src="./assets/images/regu.png"
+                                alt="Regulator">
+                        </div>
+                        <h4 class="font-bold text-base md:text-lg mb-1">Regulator</h4>
+                        <p class="text-xs md:text-sm text-gray-500">Safety certified</p>
+                    </div>
+
+                    <!-- Accessory 2 -->
+                    <div
+                        class="bg-white p-4 rounded-lg shadow border hover:border-laugfs-yellow transition cursor-pointer group hover:shadow-lg">
+                        <div
+                            class="h-32 md:h-40 bg-yellow-100 rounded mb-4 flex items-center justify-center group-hover:bg-yellow-50 transition">
+                            <!-- <i class="fa-solid fa-hose text-4xl text-gray-400 group-hover:text-laugfs-dark transition"></i> -->
+                            <img class="max-w-full max-h-40 drop-shadow-xl" src="./assets/images/hose.png"
+                                alt="Hose">
+                        </div>
+                        <h4 class="font-bold text-base md:text-lg mb-1">Gas Hose</h4>
+                        <p class="text-xs md:text-sm text-gray-500">Reinforced hose</p>
+                    </div>
+
+                    <!-- Accessory 3 -->
+                    <div
+                        class="bg-white p-4 rounded-lg shadow border hover:border-laugfs-yellow transition cursor-pointer group hover:shadow-lg">
+                        <div
+                            class="h-32 md:h-40 bg-yellow-100 rounded mb-4 flex items-center justify-center group-hover:bg-yellow-50 transition">
+                            <!-- <i class="fa-solid fa-kitchen-set text-4xl text-gray-400 group-hover:text-laugfs-dark transition"></i> -->
+                            <img class="max-w-full max-h-40 drop-shadow-xl" src="./assets/images/cooker.png"
+                                alt="Cooker">
+                        </div>
+                        <h4 class="font-bold text-base md:text-lg mb-1">Gas Cooker</h4>
+                        <p class="text-xs md:text-sm text-gray-500">Cookers</p>
+                    </div>
+
+                    <!-- Accessory 4 -->
+                    <div
+                        class="bg-white p-4 rounded-lg shadow border hover:border-laugfs-yellow transition cursor-pointer group hover:shadow-lg">
+                        <div
+                            class="h-32 md:h-40 bg-yellow-100 rounded mb-4 flex items-center justify-center group-hover:bg-yellow-50 transition">
+                            <!-- <i class="fa-solid fa-wrench text-4xl text-gray-400 group-hover:text-laugfs-dark transition"></i> -->
+                            <img class="max-w-full max-h-40 drop-shadow-xl" src="./assets/images/parts.png"
+                                alt="Parts">
+                        </div>
+                        <h4 class="font-bold text-base md:text-lg mb-1">Parts</h4>
+                        <p class="text-xs md:text-sm text-gray-500">Replacements</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-laugfs-navy text-gray-400 py-8 text-center text-sm mt-auto px-4">
+        <p class="mb-2">&copy; 2024 DDS Gas Center. All rights reserved.</p>
+        <p class="text-xs text-gray-500">Suwarapola, Piliyandala | +94 775 370 776</p>
+    </footer>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        if (btn && menu) {
+            btn.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+            });
+        }
+    </script>
+</body>
+
+</html>
